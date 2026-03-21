@@ -1,4 +1,6 @@
-import Navbar from "./Navbar";
+import NavBar from "./landing_page/Navbar";
+import TopBar from "./landing_page/Topbar";
+import Hero from "./landing_page/Hero";
 
 
 
@@ -8,9 +10,10 @@ function App() {
   return (
     <div>
 
-     <Navbar />      
-     
-
+     <NavBar />      
+     <TopBar />
+     < Hero />
+ 
   
 
     </div>
